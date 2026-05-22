@@ -42,5 +42,5 @@ func ConnectDatabase() {
 
     DB = database
 
-    fmt.Println("PostgreSQL conectado correctamente")
+    fmt.Println("Connected to PostgreSQL successfully")
 }
