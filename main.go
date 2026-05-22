@@ -22,7 +22,11 @@ func main() {
 
     routes.SetupRoutes(router)
 
-    port := os.Getenv("APP_PORT")
+    port := os.Getenv("PORT")
+
+    if port == "" {
+        port = "4000"
+    }
 
     router.Run(":" + port)
 }
